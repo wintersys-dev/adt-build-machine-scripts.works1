@@ -32,13 +32,13 @@ fi
 CLOUDHOST="$(${CAT} ${BUILD_HOME}/runtime/ACTIVE_CLOUDHOST)"
 BUILD_IDENTIFIER="$(${CAT} ${BUILD_HOME}/runtime/ACTIVE_BUILD_IDENTIFIER)"
 
-# Assign colors dynamically using standard octal escapes
-blue="$(${ECHO} -e '\033[34m')"
-purple="$(${ECHO} -e '\033[35m')"
-cyan="$(${ECHO} -e '\033[36m')"
-orange="$(${ECHO} -e '\033[33m')"
-green="$(${ECHO} -e '\033[32m')"
-reset="$(${ECHO} -e '\033[0m')"
+
+blue="$(${PRINTF} '\033[34m')"
+purple="$(${PRINTF} '\033[35m')"
+cyan="$(${PRINTF} '\033[36m')"
+orange="$(${PRINTF} '\033[33m')"
+green="$(${PRINTF} '\033[32')"
+reset="$(${PRINTF} '\033[0m')"
 
 figlet="0"
 if [ "${2}" != "" ]
